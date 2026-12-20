@@ -32,8 +32,6 @@ print("d:", d)
 
 ## Output
 
-![Question-2 Output](screenshots/Question-2-output.png)
-
 ```text
 a is False
 b is True

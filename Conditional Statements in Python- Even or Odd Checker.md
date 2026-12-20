@@ -26,8 +26,6 @@ else:
 
 ## Output
 
-![Question-1 Output](screenshots/Question-1-output.png)
-
 ```text
 Enter a number: 12
 EVEN

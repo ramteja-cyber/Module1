@@ -28,8 +28,6 @@ print("Imaginary part:", x.imag)
 
 ## Output
 
-![Question-4 Output](screenshots/Question-4-output.png)
-
 ```text
 Enter the real part: 3
 Enter the imaginary part: 4

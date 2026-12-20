@@ -19,8 +19,6 @@ print(men_stepped_on_the_moon)
 
 ## Output
 
-![Question-5 Output](screenshots/Question-5-output.png)
-
 ```text
 Enter a string: Neil Armstrong
 Neil Armstrong

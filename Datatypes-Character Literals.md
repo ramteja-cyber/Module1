@@ -18,8 +18,6 @@ print('a')
 
 ## Output
 
-![Question-3 Output](screenshots/Question-3-output.png)
-
 ```text
 T
 a
