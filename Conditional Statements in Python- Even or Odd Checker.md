@@ -13,8 +13,6 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## Program
 
-Source file: [`Question-1.py`](./Question-1.py)
-
 ```python
 # Conditional Statements in Python: Even or Odd Checker
 

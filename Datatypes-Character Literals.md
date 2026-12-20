@@ -9,8 +9,6 @@ To write a Python program that prints the characters `'T'` and `'a'` using chara
 
 ## Program
 
-Source file: [`Question-3.py`](./Question-3.py)
-
 ```python
 # Datatypes - Character Literals in Python
 

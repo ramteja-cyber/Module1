@@ -16,8 +16,6 @@ To write a Python program that evaluates and prints the results of boolean and a
 
 ## Program
 
-Source file: [`Question-2.py`](./Question-2.py)
-
 ```python
 # Datatypes - Boolean Expression Evaluation in Python
 

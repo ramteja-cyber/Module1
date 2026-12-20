@@ -10,8 +10,6 @@ To write a Python program to read a string from the user and then print it.
 
 ## Program
 
-Source file: [`Question-5.py`](./Question-5.py)
-
 ```python
 # Datatypes - Read and Print a String in Python
 

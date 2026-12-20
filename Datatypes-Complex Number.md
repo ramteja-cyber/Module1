@@ -13,8 +13,6 @@ To write a Python program that reads two integers, creates a complex number usin
 
 ## Program
 
-Source file: [`Question-4.py`](./Question-4.py)
-
 ```python
 # Datatypes - Complex Number Creation in Python
 
